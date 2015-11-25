@@ -5,6 +5,9 @@
 1. Clustering from how many mails people send to each other – also, try to predict groups of people who you want to send the email to (same as Gmail suggestions)
 1. Trying to identify friendly employees (using the content of their mail and number of friends) – notice automatic or same-format mails.
 1. People who write to their bosses write differently than the other way around
+  1. Do people's writing styles vary according to the person they're corresponding with? If there are different numbers of recipients?
+  1. Trying to infer rank/seniority/passivity (i.e. who pushes who around) in the relationship graph.
+1. Trying to infer ripple effects -- X emails Y, then figuring out that Y's email to Z was a direct result of X's email to Y. Then seeing how fast a message from one end of the company arrives at some other end/spoke in the company.
 1. Identifying employees who network a lot, people who are crucial for connections between teams.
 
 ## Productivity
@@ -13,12 +16,13 @@
 1. Identify working hours and productivity hours by content of mails
 1. Identify unusual email behavior during some time periods and try to understand what influenced them
 1. Use calendar information for all of the above
-1. try to identify fraud by key words and writing style / sending pattern
 
 ## More...
 
-1. Trying to infer rank/seniority/passivity (i.e. who pushes who around) in the relationship graph.
-1. Trying to infer ripple effects -- X emails Y, then figuring out that Y's email to Z was a direct result of X's email to Y. Then seeing how fast a message from one end of the company arrives at some other end/spoke in the company.
+
+1. ~~try to identify fraud by key words and writing style / sending pattern~~
+
+
 1. Using Enron data set as a basis for testing email classification schemes -- ML for classifying emails into folders/labels/tags 'Friends', 'Fun', 'Family', 'Work', etc.
 1. Extracting events from emails and automatically adding them to your Calendar
 1. Google's 'Did you mean?' feature -- Given that you're user X, if you're emailing user Y, what are the other user Z's that should likely be CC'ed
@@ -27,4 +31,3 @@
 Facebook "your relationship" feature -- given emails exchanged between X-Y , what can be said about their relationship?
 1. Estimate how much of a person's time is wasted reading, writing emails. 
 1. Average response time to emails. What does that say about a person...
-1. Do people's writing styles vary according to the person they're corresponding with? If there are different numbers of recipients?
