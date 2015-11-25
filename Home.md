@@ -8,6 +8,7 @@
   1. Do people's writing styles vary according to the person they're corresponding with? If there are different numbers of recipients?
   1. Trying to infer rank/seniority/passivity (i.e. who pushes who around) in the relationship graph.
 1. Trying to infer ripple effects -- X emails Y, then figuring out that Y's email to Z was a direct result of X's email to Y. Then seeing how fast a message from one end of the company arrives at some other end/spoke in the company.
+  1. Watch how e-mail ripple moves through company -- up, down, same-level seniority, etc.
 1. Identifying employees who network a lot, people who are crucial for connections between teams.
 1. Google's 'Did you mean?' feature -- Given that you're user X, if you're emailing user Y, what are the other user Z's that should likely be CC'ed
 1. Author analysis - guess male/female; rank in company (or "rank" in the email graph)
