@@ -18,11 +18,11 @@
 
 ## Productivity
 
-1. Estimating productivity and commitment of employees by studying their emails - times, spam, length of messages/conversations...
-1. Identify working hours and productivity hours by content of mails
-1. Identify unusual email behavior during some time periods and try to understand what influenced them
-1. Use calendar information for all of the above
-1. Estimate how much of a person's time is wasted reading, writing emails. 
+1. Estimating productivity and commitment of employees by studying their emails - times, spam, length of messages/conversations... (4 up)
+1. Identify working hours and productivity hours by content of mails (4 up)
+1. Identify unusual email behavior during some time periods and try to understand what influenced them. (3 down, 1 up)
+1. Use calendar information for all of the above (4 down)
+1. Estimate how much of a person's time is wasted reading, writing emails.
 1. Average response time to emails. What does that say about a person...
 
 
