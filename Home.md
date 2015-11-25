@@ -13,7 +13,7 @@
 1. Identifying employees who network a lot, people who are crucial for connections between teams.
 1. Author analysis - guess male/female; rank in company (or "rank" in the email graph)
 1. Do people with a 'sophisticated' writing style have higher rank, i.e. CEO's send out well-scripted emails
-Facebook "your relationship" feature -- given emails exchanged between X-Y , what can be said about their relationship?
+1. Facebook "your relationship" feature -- given emails exchanged between X-Y , what can be said about their relationship?
 
 
 ## Productivity
