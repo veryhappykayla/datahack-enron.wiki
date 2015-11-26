@@ -26,6 +26,11 @@
 1. Average response time to emails. What does that say about a person...
 
 
+1. Analysis of times emails are sent. Are different types (CEO, female, etc) of people more likely to send at different times?
+1. Are you more likely to send mass emails during the week, individual emails during weekend? 
+1. Do emails addressed to individuals have shorter/longer response times than emails addressed to masses? What's the tipping point? Email to 2 people? 15 people? 
+1. Length of responses to emails - do people send longer/shorter emails during different times of day. Do people respond longer/shorter depending on characteristics of who sent it? How many people were CC'ed?
+
 ## More...
 
 1. Extracting events from emails and automatically adding them to your Calendar
@@ -35,4 +40,3 @@
 
 1. ~~try to identify fraud by key words and writing style / sending pattern~~
 1. ~~Using Enron data set as a basis for testing email classification schemes -- ML for classifying emails into folders/labels/tags 'Friends', 'Fun', 'Family', 'Work', etc.~~
-
