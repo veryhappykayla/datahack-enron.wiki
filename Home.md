@@ -1,5 +1,17 @@
 # Ideas
 
+Corpus: sent e-mails (note not all of the 150 users have sent e-mails)
+
+Time descriptions of interest: calendar date, day of week (+ weekend vs. weekday), hour of day
+
+Topic descriptions of interest: fun vs. work (subjective)
+
+Analysis:
+1) Times e-mails are sent, by user
+2) Topic content of e-mails sent, by user
+3) Content of all e-mails sent, by time, 
+4) Content of e-mails sent, by user, by time
+
 ## Grouping
 
 1. Clustering from how many mails people send to each other – also, try to predict groups of people who you want to send the email to (same as Gmail suggestions)
