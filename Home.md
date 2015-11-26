@@ -2,7 +2,11 @@
 
 ***Corpus:*** sent e-mails (note not all of the 150 users have sent e-mails)
 
-***Time descriptions of interest:*** calendar date, day of week (+ weekend vs. weekday), hour of day
+***Time descriptions of interest:***
+
+1. calendar date
+2. day of week (+ weekend vs. weekday)
+3. hour of day
 
 ***Topic descriptions of interest:*** fun vs. work (subjective)
 
