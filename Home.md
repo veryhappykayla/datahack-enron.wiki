@@ -17,6 +17,8 @@
 3. Content of all e-mails sent, by time, 
 4. Content of e-mails sent, by user, by time
 
+***Network of who sends to who*** (...?)
+
 ## Grouping
 
 1. Clustering from how many mails people send to each other – also, try to predict groups of people who you want to send the email to (same as Gmail suggestions)
